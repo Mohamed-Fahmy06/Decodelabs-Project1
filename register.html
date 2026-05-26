@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register as a new patient at Because life is precious.">
+    <title>Register - Because life is precious</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">➕</span> Because life is precious
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#hours">Available Hours</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="register.html" class="btn btn-primary active">Register Now</a>
+        </div>
+    </header>
+
+    <main class="register-page bg-light">
+        <section class="container register-container">
+            <div class="register-header text-center">
+                <h1 class="section-title">Patient Registration</h1>
+                <p>Please fill out the form below to register as a new patient. Our team will contact you shortly to confirm your first appointment.</p>
+            </div>
+
+            <div class="form-card">
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Registration Submitted successfully!'); window.location.href='index.html';">
+                    
+                    <fieldset>
+                        <legend>Personal Information</legend>
+                        <div class="form-row">
+                            <div class="form-group half-width">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group half-width">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group half-width">
+                                <label for="dob">Date of Birth</label>
+                                <input type="date" id="dob" name="dob" required>
+                            </div>
+                            <div class="form-group half-width">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Medical Details</legend>
+                        <div class="form-group">
+                            <label for="condition">Primary Reason for Visit</label>
+                            <select id="condition" name="condition" required>
+                                <option value="" disabled selected>Select an option</option>
+                                <option value="sports_injury">Sports Injury</option>
+                                <option value="post_surgery">Post-Surgery Rehab</option>
+                                <option value="back_pain">Back / Neck Pain</option>
+                                <option value="joint_pain">Joint Pain (Knee, Shoulder, etc.)</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="description">Brief Description of Symptoms</label>
+                            <textarea id="description" name="description" rows="3"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="btn btn-primary btn-block btn-large">Submit Registration</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">Because life is precious</a>
+                <p>Empowering you to move better, feel better, and live better.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Because life is precious. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

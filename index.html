@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Physical Therapy Clinic - Because life is precious.">
+    <title>Because life is precious</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">➕</span> Because life is precious
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#hours">Available Hours</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="register.html" class="btn btn-primary">Register Now</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Because life is precious</h1>
+                    <p>Expert physical therapy personalized for your recovery. We help you regain strength, mobility, and confidence.</p>
+                    <div class="hero-buttons">
+                        <a href="register.html" class="btn btn-primary">Book Appointment</a>
+                        <a href="#about" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="./clinic.png" alt="Because life is precious - Physical therapy">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about bg-light">
+            <div class="container about-container">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Modern physical therapy equipment">
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About Our Clinic</h2>
+                    <p>At Because life is precious, we believe in a holistic approach to healing. Our certified physical therapists use evidence-based techniques to diagnose, treat, and prevent mobility issues.</p>
+                    <p>Whether you are recovering from surgery, dealing with a sports injury, or managing chronic pain, our state-of-the-art facility and compassionate staff are here to support your journey to full health.</p>
+                    <ul class="feature-list">
+                        <li>✔️ One-on-one personalized care</li>
+                        <li>✔️ Advanced rehabilitation equipment</li>
+                        <li>✔️ Experienced, licensed therapists</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Available Hours Section -->
+        <section id="hours" class="hours">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Available Hours</h2>
+                    <p>We offer flexible scheduling to fit your busy life.</p>
+                </div>
+                <div class="hours-grid">
+                    <article class="hours-card">
+                        <h3>Monday - Friday</h3>
+                        <p class="time">8:00 AM - 7:00 PM</p>
+                        <p class="detail">Full services available</p>
+                    </article>
+                    <article class="hours-card">
+                        <h3>Saturday</h3>
+                        <p class="time">9:00 AM - 2:00 PM</p>
+                        <p class="detail">By appointment only</p>
+                    </article>
+                    <article class="hours-card closed">
+                        <h3>Sunday</h3>
+                        <p class="time">Closed</p>
+                        <p class="detail">Rest and recover</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact bg-light">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p>Ready to start your recovery journey? Reach out to us today.</p>
+                    <div class="info-item">
+                        <strong>📍 Address:</strong>
+                        <p>Egypt - Aswan</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>📞 Phone:</strong>
+                        <p>01103149905</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>✉️ Email:</strong>
+                        <p>mohamedfahmy1757@gmail.com</p>
+                    </div>
+                </div>
+                <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Message Sent!');">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Mohamed Fahmy">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="mohamedfahmy1757@gmail.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">Because life is precious</a>
+                <p>Empowering you to move better, feel better, and live better.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Because life is precious. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
